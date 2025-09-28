@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Shape of You",
+    "singer": "Ed Sheeran",
+    "style": "Pop",
+    "album": "÷",
+    "year": "2017",
+    "url": "https://example.com/shape-of-you"
+  },
+  {
+    "title": "Blinding Lights",
+    "singer": "",
+    "style": "Pop",
+    "album": "After Hours",
+    "year": "2020",
+    "url": "https://example.com/blinding-lights"
+  },
+  {
+    "title": "Bohemian Rhapsody",
+    "singer": "Queen",
+    "style": "Rock",
+    "album": "A Night at the Opera",
+    "year": "1975",
+    "url": "https://example.com/bohemian-rhapsody"
+  },
+  {
+    "title": "Rolling in the Deep",
+    "singer": "Adele",
+    "style": "Soul",
+    "album": "21",
+    "year": "2010",
+    "url": "https://example.com/rolling-in-the-deep"
+  },
+  {
+    "title": "Smells Like Teen Spirit",
+    "singer": "",
+    "style": "Grunge",
+    "album": "Nevermind",
+    "year": "1991",
+    "url": "https://example.com/smells-like-teen-spirit"
+  },
+  {
+    "title": "Billie Jean",
+    "singer": "Michael Jackson",
+    "style": "Pop",
+    "album": "Thriller",
+    "year": "1982",
+    "url": "https://example.com/billie-jean"
+  },
+  {
+    "title": "Like a Rolling Stone",
+    "singer": "Bob Dylan",
+    "style": "Folk Rock",
+    "album": "Highway 61 Revisited",
+    "year": "1965",
+    "url": "https://example.com/like-a-rolling-stone"
+  },
+  {
+    "title": "Someone Like You",
+    "singer": "",
+    "style": "Soul",
+    "album": "21",
+    "year": "2011",
+    "url": "https://example.com/someone-like-you"
+  },
+  {
+    "title": "Hotel California",
+    "singer": "Eagles",
+    "style": "Rock",
+    "album": "Hotel California",
+    "year": "1976",
+    "url": "https://example.com/hotel-california"
+  },
+  {
+    "title": "Superstition",
+    "singer": "Stevie Wonder",
+    "style": "Funk",
+    "album": "Talking Book",
+    "year": "1972",
+    "url": "https://example.com/superstition"
+  }
+]
